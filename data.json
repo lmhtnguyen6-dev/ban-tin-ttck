@@ -1,5 +1,5 @@
 {
-  "cap_nhat_luc": "2026-11-30 00:38:27",
+  "cap_nhat_luc": "2026-11-30 06:56:23",
   "che_do": "ai",
   "so_tin": 30,
   "tin": [
@@ -7,7 +7,7 @@
       "tieu_de": "Lợi nhuận Eximbank (EIB) giảm gần 68%, nợ nhóm 2 tăng lên mức cao nhất hơn 10 năm",
       "chu_de": "Doanh nghiệp niêm yết",
       "diem_tac_dong": 8,
-      "ly_do": "Lợi nhuận Eximbank giảm mạnh, nợ nhóm 2 tăng cao, ảnh hưởng trực tiếp đến EIB.",
+      "ly_do": "Lợi nhuận giảm mạnh và nợ xấu tăng của Eximbank tác động tiêu cực đến giá cổ phiếu EIB.",
       "sac_thai": "tiêu cực",
       "nguon": "CafeF Chứng khoán",
       "so_nguon": 1,
@@ -15,32 +15,10 @@
       "link": "https://cafef.vn/loi-nhuan-eximbank-eib-giam-gan-68-no-nhom-2-tang-len-muc-cao-nhat-hon-10-nam-18826112921114771.chn"
     },
     {
-      "tieu_de": "Vượt cả Vietcombank, VietinBank và BIDV, hai ngân hàng tư nhân tăng dư nợ cho vay hơn 60.000 tỷ đồng chỉ trong 3 tháng",
-      "chu_de": "Doanh nghiệp niêm yết",
-      "diem_tac_dong": 8,
-      "ly_do": "Hai ngân hàng tư nhân tăng dư nợ cho vay mạnh, ảnh hưởng đến ngành ngân hàng.",
-      "sac_thai": "tích cực",
-      "nguon": "CafeF Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-11-30 00:00",
-      "link": "https://cafef.vn/vuot-ca-vietcombank-vietinbank-va-bidv-hai-ngan-hang-tu-nhan-tang-du-no-cho-vay-hon-60000-ty-dong-chi-trong-3-thang-18826112921471372.chn"
-    },
-    {
-      "tieu_de": "“Ông lớn” bia Sabeco (SAB) đối mặt áp lực kép từ thuế tiêu thụ đặc biệt và chi phí tăng cao",
-      "chu_de": "Doanh nghiệp niêm yết",
-      "diem_tac_dong": 8,
-      "ly_do": "Sabeco đối mặt áp lực từ thuế tiêu thụ đặc biệt và chi phí tăng cao, ảnh hưởng SAB.",
-      "sac_thai": "tiêu cực",
-      "nguon": "CafeF Doanh nghiệp",
-      "so_nguon": 1,
-      "thoi_gian": "2026-11-29 20:32",
-      "link": "https://cafef.vn/ong-lon-bia-sabeco-sab-doi-mat-ap-luc-kep-tu-thue-tieu-thu-dac-biet-va-chi-phi-tang-cao-18826112920324518.chn"
-    },
-    {
       "tieu_de": "Nợ xấu ngân hàng hiện ra sao?",
       "chu_de": "Vĩ mô Việt Nam",
       "diem_tac_dong": 8,
-      "ly_do": "Nợ xấu ngân hàng tăng cao, tỷ lệ bao phủ nợ xấu suy giảm, ảnh hưởng ngành ngân hàng.",
+      "ly_do": "Nợ xấu ngân hàng tăng và tỷ lệ bao phủ suy giảm là rủi ro lớn cho hệ thống tài chính.",
       "sac_thai": "tiêu cực",
       "nguon": "CafeF Tài chính",
       "so_nguon": 1,
@@ -48,43 +26,87 @@
       "link": "https://cafef.vn/no-xau-ngan-hang-hien-ra-sao-188261129201426536.chn"
     },
     {
-      "tieu_de": "Agribank vừa giảm mạnh lãi suất tiết kiệm, có kỳ hạn giảm tới 3,1 điểm %",
-      "chu_de": "Chính sách & NHNN",
-      "diem_tac_dong": 8,
-      "ly_do": "Agribank giảm mạnh lãi suất tiết kiệm, có thể thúc đẩy dòng tiền vào kênh đầu tư khác.",
-      "sac_thai": "tích cực",
-      "nguon": "CafeF Tài chính",
+      "tieu_de": "HAGL Invest dự kiến chào bán gần 13 triệu cổ phiếu cho cổ đông",
+      "chu_de": "Doanh nghiệp niêm yết",
+      "diem_tac_dong": 7,
+      "ly_do": "HAGL Invest chào bán cổ phiếu sẽ ảnh hưởng đến cơ cấu vốn và giá cổ phiếu của doanh nghiệp.",
+      "sac_thai": "trung tính",
+      "nguon": "CafeF Doanh nghiệp",
       "so_nguon": 1,
-      "thoi_gian": "2026-11-29 09:58",
-      "link": "https://cafef.vn/agribank-vua-giam-manh-lai-suat-tiet-kiem-co-ky-han-giam-toi-31-diem-188261129095940422.chn"
+      "thoi_gian": "2026-11-30 06:54",
+      "link": "https://cafef.vn/hagl-invest-du-kien-chao-ban-gan-13-trieu-co-phieu-cho-co-dong-188261130065429666.chn"
     },
     {
-      "tieu_de": "Tổng giám đốc FIDT: “Khi mọi thứ bi quan tột đỉnh cũng là thời điểm dễ đảo chiều”",
+      "tieu_de": "Chứng khoán tháng 12: Cơ hội hay sóng gió?",
       "chu_de": "Dòng tiền & khối ngoại",
       "diem_tac_dong": 7,
-      "ly_do": "Chuyên gia nhận định thị trường bi quan tột đỉnh là thời điểm dễ đảo chiều, cơ hội đầu tư.",
-      "sac_thai": "tích cực",
+      "ly_do": "Đánh giá cơ hội và rủi ro thị trường tháng 12 ảnh hưởng tâm lý nhà đầu tư.",
+      "sac_thai": "trung tính",
       "nguon": "CafeF Chứng khoán",
       "so_nguon": 1,
-      "thoi_gian": "2026-11-30 00:05",
-      "link": "https://cafef.vn/tong-giam-doc-fidt-khi-moi-thu-bi-quan-tot-dinh-cung-la-thoi-diem-de-dao-chieu-188261129162556633.chn"
+      "thoi_gian": "2026-11-29 17:52",
+      "link": "https://cafef.vn/chung-khoan-thang-12-co-hoi-hay-song-gio-188261129175215974.chn"
+    },
+    {
+      "tieu_de": "Ngày 30/11, lãi suất tiết kiệm tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB là bao nhiêu?",
+      "chu_de": "Chính sách & NHNN",
+      "diem_tac_dong": 7,
+      "ly_do": "Lãi suất tiết kiệm của các ngân hàng lớn ảnh hưởng đến dòng tiền và chi phí vốn.",
+      "sac_thai": "trung tính",
+      "nguon": "CafeF Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-11-30 01:00",
+      "link": "https://cafef.vn/ngay-30-11-lai-suat-tiet-kiem-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-la-bao-nhieu-188261129220945449.chn"
     },
     {
       "tieu_de": "Bộ trưởng Tài chính thông tin về mức thuế hàng xuất Mỹ",
       "chu_de": "Chính sách & NHNN",
       "diem_tac_dong": 7,
-      "ly_do": "Bộ trưởng Tài chính thông tin về thuế hàng xuất Mỹ, ảnh hưởng đến doanh nghiệp xuất khẩu.",
+      "ly_do": "Chính sách thuế quan của Mỹ ảnh hưởng đến xuất khẩu và các doanh nghiệp liên quan.",
       "sac_thai": "tích cực",
-      "nguon": "CafeF Tài chính, CafeF Vĩ mô",
-      "so_nguon": 2,
+      "nguon": "CafeF Tài chính, CafeF Vĩ mô, VnExpress Kinh doanh",
+      "so_nguon": 3,
       "thoi_gian": "2026-11-29 17:21",
       "link": "https://cafef.vn/bo-truong-tai-chinh-thong-tin-ve-muc-thue-hang-xuat-my-188261129172200714.chn"
+    },
+    {
+      "tieu_de": "Một đại gia Việt vừa mở thêm 2.000 siêu thị từ đầu năm, mỗi ngày thu hơn 170 tỷ",
+      "chu_de": "Doanh nghiệp niêm yết",
+      "diem_tac_dong": 7,
+      "ly_do": "Tốc độ mở rộng của Bách Hóa Xanh ảnh hưởng đến doanh thu và lợi nhuận của doanh nghiệp bán lẻ.",
+      "sac_thai": "tích cực",
+      "nguon": "CafeF Chứng khoán",
+      "so_nguon": 1,
+      "thoi_gian": "2026-11-30 00:05",
+      "link": "https://cafef.vn/mot-dai-gia-viet-vua-mo-them-2000-sieu-thi-tu-dau-nam-moi-ngay-thu-hon-170-ty-188261129223453137.chn"
+    },
+    {
+      "tieu_de": "Con trai tỷ phú Phạm Nhật Vượng xây đường ống dẫn nước dài gần 30 km, công suất 520 triệu lít/ngày cho siêu dự án gần 80.000 tỷ đồng",
+      "chu_de": "Doanh nghiệp niêm yết",
+      "diem_tac_dong": 7,
+      "ly_do": "Dự án đầu tư lớn của con trai tỷ phú Phạm Nhật Vượng tác động đến các doanh nghiệp liên quan.",
+      "sac_thai": "tích cực",
+      "nguon": "CafeF Doanh nghiệp",
+      "so_nguon": 1,
+      "thoi_gian": "2026-11-30 00:02",
+      "link": "https://cafef.vn/con-trai-ty-phu-pham-nhat-vuong-xay-duong-ong-dan-nuoc-dai-gan-30-km-cong-suat-520-trieu-lit-ngay-cho-sieu-du-an-gan-80000-ty-dong-188261129225311925.chn"
+    },
+    {
+      "tieu_de": "Vượt cả Vietcombank, VietinBank và BIDV, hai ngân hàng tư nhân tăng dư nợ cho vay hơn 60.000 tỷ đồng chỉ trong 3 tháng",
+      "chu_de": "Doanh nghiệp niêm yết",
+      "diem_tac_dong": 7,
+      "ly_do": "Tăng trưởng dư nợ cho vay của các ngân hàng tư nhân phản ánh hoạt động kinh doanh tích cực.",
+      "sac_thai": "tích cực",
+      "nguon": "CafeF Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-11-30 00:00",
+      "link": "https://cafef.vn/vuot-ca-vietcombank-vietinbank-va-bidv-hai-ngan-hang-tu-nhan-tang-du-no-cho-vay-hon-60000-ty-dong-chi-trong-3-thang-18826112921471372.chn"
     },
     {
       "tieu_de": "Phó Tổng Giám đốc Nam Việt đăng ký mua 1 triệu cổ phiếu ANV",
       "chu_de": "Doanh nghiệp niêm yết",
       "diem_tac_dong": 7,
-      "ly_do": "Phó Tổng Giám đốc Nam Việt đăng ký mua 1 triệu cổ phiếu ANV, tín hiệu tích cực.",
+      "ly_do": "Phó Tổng Giám đốc đăng ký mua cổ phiếu ANV thể hiện niềm tin vào doanh nghiệp.",
       "sac_thai": "tích cực",
       "nguon": "CafeF Chứng khoán",
       "so_nguon": 1,
@@ -92,32 +114,21 @@
       "link": "https://cafef.vn/pho-tong-giam-doc-nam-viet-dang-ky-mua-1-trieu-co-phieu-anv-188261129094313399.chn"
     },
     {
-      "tieu_de": "Iran triển khai quân dọc biên giới, sẵn sàng kịch bản Mỹ tấn công trên bộ",
-      "chu_de": "Thế giới & địa chính trị",
+      "tieu_de": "“Ông lớn” bia Sabeco (SAB) đối mặt áp lực kép từ thuế tiêu thụ đặc biệt và chi phí tăng cao",
+      "chu_de": "Doanh nghiệp niêm yết",
       "diem_tac_dong": 7,
-      "ly_do": "Iran triển khai quân dọc biên giới, căng thẳng địa chính trị leo thang.",
+      "ly_do": "Sabeco đối mặt áp lực thuế và chi phí tăng cao, ảnh hưởng đến lợi nhuận và giá cổ phiếu SAB.",
       "sac_thai": "tiêu cực",
-      "nguon": "CafeF Tài chính quốc tế",
+      "nguon": "CafeF Doanh nghiệp",
       "so_nguon": 1,
-      "thoi_gian": "2026-11-29 21:27",
-      "link": "https://cafef.vn/iran-trien-khai-quan-doc-bien-gioi-san-sang-kich-ban-my-tan-cong-tren-bo-188261129200122089.chn"
-    },
-    {
-      "tieu_de": "Ukraine lên kế hoạch phá hủy hoàn toàn cầu Kerch ở Crimea",
-      "chu_de": "Thế giới & địa chính trị",
-      "diem_tac_dong": 7,
-      "ly_do": "Ukraine lên kế hoạch phá hủy cầu Kerch, leo thang xung đột Nga-Ukraine.",
-      "sac_thai": "tiêu cực",
-      "nguon": "CafeF Tài chính quốc tế, VnExpress Thế giới",
-      "so_nguon": 2,
-      "thoi_gian": "2026-11-29 21:11",
-      "link": "https://cafef.vn/ukraine-len-ke-hoach-pha-huy-hoan-toan-cau-kerch-o-crimea-18826112920000691.chn"
+      "thoi_gian": "2026-11-29 20:32",
+      "link": "https://cafef.vn/ong-lon-bia-sabeco-sab-doi-mat-ap-luc-kep-tu-thue-tieu-thu-dac-biet-va-chi-phi-tang-cao-18826112920324518.chn"
     },
     {
       "tieu_de": "BIG kiện toàn Ban Tổng Giám đốc với bộ ba sáng lập",
       "chu_de": "Doanh nghiệp niêm yết",
       "diem_tac_dong": 7,
-      "ly_do": "Lợi nhuận BIG tăng hơn 10 lần, kiện toàn Ban Tổng Giám đốc, tín hiệu tích cực cho BIG.",
+      "ly_do": "Lợi nhuận tăng và kiện toàn ban lãnh đạo của BIG tác động tích cực đến doanh nghiệp.",
       "sac_thai": "tích cực",
       "nguon": "CafeF Chứng khoán",
       "so_nguon": 1,
@@ -125,21 +136,10 @@
       "link": "https://cafef.vn/big-kien-toan-ban-tong-giam-doc-voi-bo-ba-sang-lap-188261128084424017.chn"
     },
     {
-      "tieu_de": "Arab Saudi tấn công cảng Yemen, Houthi tuyên bố sẽ đáp trả",
-      "chu_de": "Thế giới & địa chính trị",
-      "diem_tac_dong": 7,
-      "ly_do": "Arab Saudi tấn công cảng Yemen, căng thẳng địa chính trị Trung Đông leo thang.",
-      "sac_thai": "tiêu cực",
-      "nguon": "VnExpress Thế giới",
-      "so_nguon": 1,
-      "thoi_gian": "2026-11-29 19:16",
-      "link": "https://vnexpress.net/arab-saudi-tan-cong-cang-yemen-houthi-tuyen-bo-se-dap-tra-5150260.html"
-    },
-    {
       "tieu_de": "Đại gia Lê Văn Kiểm rót hơn 7.600 tỷ đồng xây nhà máy điện nổi trên mặt hồ lớn bằng 500 sân bóng đá, gấp 1,4 lần công trình từng lớn nhất Đông Nam Á",
       "chu_de": "Doanh nghiệp niêm yết",
       "diem_tac_dong": 7,
-      "ly_do": "Đại gia Lê Văn Kiểm rót vốn lớn xây nhà máy điện nổi, ảnh hưởng ngành năng lượng.",
+      "ly_do": "Dự án điện mặt trời lớn của đại gia Lê Văn Kiểm tác động đến ngành năng lượng và các doanh nghiệp liên quan.",
       "sac_thai": "tích cực",
       "nguon": "CafeF Doanh nghiệp",
       "so_nguon": 1,
@@ -150,7 +150,7 @@
       "tieu_de": "Ông Vũ Văn Tiền xây nhà máy sản xuất 6.000 robot hình người và 6.000 robot bốn chân mỗi năm, khởi công luôn nhà máy chip bán dẫn",
       "chu_de": "Doanh nghiệp niêm yết",
       "diem_tac_dong": 7,
-      "ly_do": "Ông Vũ Văn Tiền xây nhà máy robot và chip bán dẫn, thúc đẩy ngành công nghệ.",
+      "ly_do": "Dự án sản xuất robot và chip bán dẫn của ông Vũ Văn Tiền thúc đẩy ngành công nghệ.",
       "sac_thai": "tích cực",
       "nguon": "CafeF Doanh nghiệp",
       "so_nguon": 1,
@@ -158,21 +158,10 @@
       "link": "https://cafef.vn/ong-vu-van-tien-xay-nha-may-san-xuat-6000-robot-hinh-nguoi-va-6000-robot-bon-chan-moi-nam-khoi-cong-luon-nha-may-chip-ban-dan-188261129180025294.chn"
     },
     {
-      "tieu_de": "Ngân hàng thứ 7 tại Mỹ đóng cửa trong năm nay",
-      "chu_de": "Fed & lãi suất toàn cầu",
-      "diem_tac_dong": 7,
-      "ly_do": "Ngân hàng thứ 7 tại Mỹ đóng cửa, gây lo ngại về ổn định hệ thống tài chính toàn cầu.",
-      "sac_thai": "tiêu cực",
-      "nguon": "VnExpress Kinh doanh",
-      "so_nguon": 1,
-      "thoi_gian": "2026-11-29 18:00",
-      "link": "https://vnexpress.net/ngan-hang-thu-7-tai-my-dong-cua-trong-nam-nay-5150201.html"
-    },
-    {
       "tieu_de": "Sau 13 tháng từ ngày khởi công, Việt Nam chính thức có thêm nhà máy sản xuất ô tô, hướng đến công suất 200.000 xe/năm",
       "chu_de": "Vĩ mô Việt Nam",
       "diem_tac_dong": 7,
-      "ly_do": "Việt Nam có thêm nhà máy sản xuất ô tô, thúc đẩy ngành công nghiệp ô tô.",
+      "ly_do": "Nhà máy sản xuất ô tô mới thúc đẩy ngành công nghiệp ô tô và thu hút đầu tư.",
       "sac_thai": "tích cực",
       "nguon": "CafeF Vĩ mô",
       "so_nguon": 1,
@@ -180,43 +169,32 @@
       "link": "https://cafef.vn/sau-13-thang-tu-ngay-khoi-cong-viet-nam-chinh-thuc-co-them-nha-may-san-xuat-o-to-huong-den-cong-suat-200000-xe-nam-188261129164540023.chn"
     },
     {
-      "tieu_de": "Hơn 500 UAV Ukraine nhắm đến Moskva",
-      "chu_de": "Thế giới & địa chính trị",
-      "diem_tac_dong": 7,
-      "ly_do": "Ukraine tấn công Moskva bằng UAV, leo thang xung đột Nga-Ukraine.",
-      "sac_thai": "tiêu cực",
-      "nguon": "CafeF Tài chính quốc tế, VnExpress Thế giới",
-      "so_nguon": 2,
-      "thoi_gian": "2026-11-29 16:40",
-      "link": "https://vnexpress.net/hon-500-uav-ukraine-nham-den-moskva-5150232.html"
+      "tieu_de": "Hải Phòng: Gắn mã QR giám sát tiến độ giải ngân đầu tư công",
+      "chu_de": "Chính sách & NHNN",
+      "diem_tac_dong": 6,
+      "ly_do": "Giám sát giải ngân đầu tư công có thể thúc đẩy tiến độ dự án và tăng trưởng kinh tế.",
+      "sac_thai": "tích cực",
+      "nguon": "CafeF Vĩ mô",
+      "so_nguon": 1,
+      "thoi_gian": "2026-11-29 17:00",
+      "link": "https://cafef.vn/hai-phong-gan-ma-qr-giam-sat-tien-do-giai-ngan-dau-tu-cong-188261129163700995.chn"
     },
     {
-      "tieu_de": "TMT hé lộ xe van điện cho khách Việt: Kiểu dáng như Ford Transit, dùng pin CATL, sạc đầy đi 345 km",
-      "chu_de": "Doanh nghiệp niêm yết",
-      "diem_tac_dong": 7,
-      "ly_do": "TMT hé lộ xe van điện, thúc đẩy ngành ô tô điện và tiềm năng cho TMT.",
+      "tieu_de": "Việt Nam vượt Nhật Bản và Trung Quốc, trở thành thị trường nghìn tỷ từ chiếc máy đo huyết áp Omron, vừa xây thêm nhà máy thứ hai rộng 12.000 m²",
+      "chu_de": "Vĩ mô Việt Nam",
+      "diem_tac_dong": 6,
+      "ly_do": "Việt Nam trở thành cứ điểm sản xuất lớn cho Omron, thu hút FDI và tăng trưởng công nghiệp.",
       "sac_thai": "tích cực",
       "nguon": "CafeF Doanh nghiệp",
       "so_nguon": 1,
-      "thoi_gian": "2026-11-29 12:50",
-      "link": "https://cafef.vn/tmt-he-lo-xe-van-dien-cho-khach-viet-kieu-dang-nhu-ford-transit-dung-pin-catl-sac-day-di-345-km-188261129125059232.chn"
-    },
-    {
-      "tieu_de": "Chuyên gia: VN-Index vẫn trong xu hướng giảm giá ngắn hạn",
-      "chu_de": "Dòng tiền & khối ngoại",
-      "diem_tac_dong": 6,
-      "ly_do": "Chuyên gia nhận định xu hướng giảm giá ngắn hạn của VN-Index, cần thận trọng.",
-      "sac_thai": "tiêu cực",
-      "nguon": "CafeF Chứng khoán",
-      "so_nguon": 1,
-      "thoi_gian": "2026-11-29 21:10",
-      "link": "https://cafef.vn/chuyen-gia-vn-index-van-trong-xu-huong-giam-gia-ngan-han-188261129211010994.chn"
+      "thoi_gian": "2026-11-30 00:01",
+      "link": "https://cafef.vn/viet-nam-vuot-nhat-ban-va-trung-quoc-tro-thanh-thi-truong-nghin-ty-tu-chiec-may-do-huyet-ap-omron-vua-xay-them-nha-may-thu-hai-rong-12000-m-188261129223318802.chn"
     },
     {
       "tieu_de": "Giám đốc Techcombank chỉ ra kênh đầu tư triển vọng dự báo đón dòng tiền lớn 5-10 năm tới",
       "chu_de": "Dòng tiền & khối ngoại",
       "diem_tac_dong": 6,
-      "ly_do": "Giám đốc Techcombank chỉ ra kênh đầu tư tài chính triển vọng, thu hút dòng tiền lớn.",
+      "ly_do": "Quan điểm về kênh đầu tư triển vọng có thể định hướng dòng tiền vào thị trường tài chính.",
       "sac_thai": "tích cực",
       "nguon": "CafeF Chứng khoán",
       "so_nguon": 1,
@@ -224,10 +202,21 @@
       "link": "https://cafef.vn/giam-doc-techcombank-chi-ra-kenh-dau-tu-trien-vong-du-bao-don-dong-tien-lon-5-10-nam-toi-188261129120820948.chn"
     },
     {
+      "tieu_de": "24 nhà máy thủy điện có thể mở rộng thêm 4.250 MW",
+      "chu_de": "Chính sách & NHNN",
+      "diem_tac_dong": 6,
+      "ly_do": "Mở rộng công suất thủy điện giúp đáp ứng nhu cầu điện, ảnh hưởng đến ngành năng lượng.",
+      "sac_thai": "tích cực",
+      "nguon": "VnExpress Kinh doanh",
+      "so_nguon": 1,
+      "thoi_gian": "2026-11-30 00:03",
+      "link": "https://vnexpress.net/24-nha-may-thuy-dien-co-the-mo-rong-them-4-250-mw-5150243.html"
+    },
+    {
       "tieu_de": "Tập đoàn của Warren Buffett âm thầm xả hàng loạt cổ phiếu thuộc 1 lĩnh vực, tăng mua gấp đôi 1 cổ phiếu",
       "chu_de": "Dòng tiền & khối ngoại",
       "diem_tac_dong": 6,
-      "ly_do": "Tập đoàn của Warren Buffett xả cổ phiếu một lĩnh vực, tăng mua cổ phiếu khác.",
+      "ly_do": "Động thái mua bán cổ phiếu của tập đoàn Warren Buffett ảnh hưởng tâm lý nhà đầu tư toàn cầu.",
       "sac_thai": "trung tính",
       "nguon": "CafeF Tài chính quốc tế",
       "so_nguon": 1,
@@ -238,7 +227,7 @@
       "tieu_de": "Hà Nội đặt mục tiêu tăng trưởng 11% trong năm 2027",
       "chu_de": "Vĩ mô Việt Nam",
       "diem_tac_dong": 6,
-      "ly_do": "Hà Nội đặt mục tiêu tăng trưởng 11% năm 2027, thúc đẩy kinh tế địa phương.",
+      "ly_do": "Mục tiêu tăng trưởng của Hà Nội phản ánh triển vọng kinh tế và thu hút đầu tư.",
       "sac_thai": "tích cực",
       "nguon": "CafeF Vĩ mô",
       "so_nguon": 1,
@@ -246,43 +235,21 @@
       "link": "https://cafef.vn/ha-noi-dat-muc-tieu-tang-truong-11-trong-nam-2027-188261129164128387.chn"
     },
     {
-      "tieu_de": "Tổng thống Zelensky tuyên bố Ukraine sẵn sàng ngừng bắn dọc theo chiến tuyến",
+      "tieu_de": "Ngân hàng thứ 7 tại Mỹ đóng cửa trong năm nay",
       "chu_de": "Thế giới & địa chính trị",
       "diem_tac_dong": 6,
-      "ly_do": "Tổng thống Ukraine tuyên bố sẵn sàng ngừng bắn, giảm căng thẳng địa chính trị.",
-      "sac_thai": "tích cực",
-      "nguon": "CafeF Tài chính quốc tế",
-      "so_nguon": 1,
-      "thoi_gian": "2026-11-29 21:48",
-      "link": "https://cafef.vn/tong-thong-zelensky-tuyen-bo-ukraine-san-sang-ngung-ban-doc-theo-chien-tuyen-188261129214812326.chn"
-    },
-    {
-      "tieu_de": "Châu Âu rút lượng khí đốt kỷ lục từ kho dự trữ trong tháng đầu tiên mùa sưởi ấm",
-      "chu_de": "Hàng hóa",
-      "diem_tac_dong": 6,
-      "ly_do": "Châu Âu rút lượng khí đốt kỷ lục, có thể ảnh hưởng giá năng lượng toàn cầu.",
+      "ly_do": "Vụ đổ vỡ ngân hàng tại Mỹ có thể ảnh hưởng đến tâm lý thị trường tài chính toàn cầu.",
       "sac_thai": "tiêu cực",
-      "nguon": "CafeF Tài chính quốc tế",
+      "nguon": "VnExpress Kinh doanh",
       "so_nguon": 1,
-      "thoi_gian": "2026-11-29 19:00",
-      "link": "https://cafef.vn/chau-au-rut-luong-khi-dot-ky-luc-tu-kho-du-tru-trong-thang-dau-tien-mua-suoi-am-188261129152923273.chn"
-    },
-    {
-      "tieu_de": "Máy bay trinh sát NATO bay vòng quanh khu vực Kaliningrad trong hơn 5 giờ",
-      "chu_de": "Thế giới & địa chính trị",
-      "diem_tac_dong": 6,
-      "ly_do": "Máy bay trinh sát NATO bay gần Kaliningrad, gia tăng căng thẳng địa chính trị.",
-      "sac_thai": "tiêu cực",
-      "nguon": "CafeF Tài chính quốc tế",
-      "so_nguon": 1,
-      "thoi_gian": "2026-11-29 18:30",
-      "link": "https://cafef.vn/may-bay-trinh-sat-nato-bay-vong-quanh-khu-vuc-kaliningrad-trong-hon-5-gio-188261129152646869.chn"
+      "thoi_gian": "2026-11-29 18:00",
+      "link": "https://vnexpress.net/ngan-hang-thu-7-tai-my-dong-cua-trong-nam-nay-5150201.html"
     },
     {
       "tieu_de": "TP Hồ Chí Minh: Kết nối các cực đô thị bằng mạng lưới giao thông công cộng",
       "chu_de": "Chính sách & NHNN",
       "diem_tac_dong": 6,
-      "ly_do": "TP Hồ Chí Minh phát triển mạng lưới giao thông công cộng, thúc đẩy đầu tư công.",
+      "ly_do": "Định hướng phát triển giao thông công cộng tại TP.HCM thúc đẩy đầu tư công và hạ tầng.",
       "sac_thai": "tích cực",
       "nguon": "CafeF Vĩ mô",
       "so_nguon": 1,
@@ -290,48 +257,81 @@
       "link": "https://cafef.vn/tp-ho-chi-minh-ket-noi-cac-cuc-do-thi-bang-mang-luoi-giao-thong-cong-cong-188261129144951644.chn"
     },
     {
-      "tieu_de": "Iran sản xuất loạt máy bay không người lái mới, có mẫu giống của Mỹ",
-      "chu_de": "Thế giới & địa chính trị",
+      "tieu_de": "Doanh nghiệp FDI và doanh nghiệp trong nước: Cần hình thành cơ chế kết nối thực chất",
+      "chu_de": "Vĩ mô Việt Nam",
       "diem_tac_dong": 6,
-      "ly_do": "Iran sản xuất loạt máy bay không người lái mới, gia tăng năng lực quân sự.",
+      "ly_do": "Kết nối doanh nghiệp FDI và trong nước thúc đẩy tăng trưởng kinh tế và chuỗi cung ứng.",
+      "sac_thai": "tích cực",
+      "nguon": "CafeF Vĩ mô",
+      "so_nguon": 1,
+      "thoi_gian": "2026-11-29 07:56",
+      "link": "https://cafef.vn/doanh-nghiep-fdi-va-doanh-nghiep-trong-nuoc-can-hinh-thanh-co-che-ket-noi-thuc-chat-188261129072533234.chn"
+    },
+    {
+      "tieu_de": "Chứng khoán Mỹ sắp giao dịch 23 giờ mỗi ngày",
+      "chu_de": "Thế giới & địa chính trị",
+      "diem_tac_dong": 5,
+      "ly_do": "Kéo dài thời gian giao dịch chứng khoán Mỹ có thể ảnh hưởng đến dòng tiền toàn cầu.",
+      "sac_thai": "trung tính",
+      "nguon": "VnExpress Kinh doanh",
+      "so_nguon": 1,
+      "thoi_gian": "2026-11-29 13:23",
+      "link": "https://vnexpress.net/chung-khoan-my-sap-giao-dich-23-gio-moi-ngay-5150207.html"
+    },
+    {
+      "tieu_de": "Hà Nội lựa chọn 20 doanh nghiệp công nghệ số thúc đẩy xuất khẩu",
+      "chu_de": "Chính sách & NHNN",
+      "diem_tac_dong": 5,
+      "ly_do": "Hỗ trợ doanh nghiệp công nghệ số xuất khẩu thúc đẩy tăng trưởng ngành và kinh tế.",
+      "sac_thai": "tích cực",
+      "nguon": "CafeF Doanh nghiệp",
+      "so_nguon": 1,
+      "thoi_gian": "2026-11-29 20:08",
+      "link": "https://cafef.vn/ha-noi-lua-chon-20-doanh-nghiep-cong-nghe-so-thuc-day-xuat-khau-18826112918083037.chn"
+    },
+    {
+      "tieu_de": "Máy bay Pháp khổng lồ cao gần 17 m, 2 động cơ Rolls-Royce sức đẩy 64,5 tấn, tháo sạch 300 ghế để chở 62 tấn hàng, chọn Hà Nội cho chuyến thương mại đầu tiên",
+      "chu_de": "Vĩ mô Việt Nam",
+      "diem_tac_dong": 5,
+      "ly_do": "Chuyến bay thương mại đầu tiên của máy bay vận tải lớn đến Hà Nội thúc đẩy logistics và thương mại.",
+      "sac_thai": "tích cực",
+      "nguon": "CafeF Doanh nghiệp",
+      "so_nguon": 1,
+      "thoi_gian": "2026-11-30 00:01",
+      "link": "https://cafef.vn/may-bay-phap-khong-lo-cao-gan-17-m-2-dong-co-rolls-royce-suc-day-645-tan-thao-sach-300-ghe-de-cho-62-tan-hang-chon-ha-noi-cho-chuyen-thuong-mai-dau-tien-188261129224146296.chn"
+    },
+    {
+      "tieu_de": "Tổng thống Zelensky tuyên bố Ukraine sẵn sàng ngừng bắn dọc theo chiến tuyến",
+      "chu_de": "Thế giới & địa chính trị",
+      "diem_tac_dong": 5,
+      "ly_do": "Tuyên bố ngừng bắn của Ukraine có thể giảm căng thẳng địa chính trị toàn cầu.",
+      "sac_thai": "tích cực",
+      "nguon": "CafeF Tài chính quốc tế",
+      "so_nguon": 1,
+      "thoi_gian": "2026-11-29 21:48",
+      "link": "https://cafef.vn/tong-thong-zelensky-tuyen-bo-ukraine-san-sang-ngung-ban-doc-theo-chien-tuyen-188261129214812326.chn"
+    },
+    {
+      "tieu_de": "Iran triển khai quân dọc biên giới, sẵn sàng kịch bản Mỹ tấn công trên bộ",
+      "chu_de": "Thế giới & địa chính trị",
+      "diem_tac_dong": 5,
+      "ly_do": "Căng thẳng quân sự Iran-Mỹ có thể ảnh hưởng đến giá dầu và tâm lý thị trường toàn cầu.",
       "sac_thai": "tiêu cực",
       "nguon": "CafeF Tài chính quốc tế",
       "so_nguon": 1,
-      "thoi_gian": "2026-11-29 15:38",
-      "link": "https://cafef.vn/iran-san-xuat-loat-may-bay-khong-nguoi-lai-moi-co-mau-giong-cua-my-188261129151534699.chn"
+      "thoi_gian": "2026-11-29 21:27",
+      "link": "https://cafef.vn/iran-trien-khai-quan-doc-bien-gioi-san-sang-kich-ban-my-tan-cong-tren-bo-188261129200122089.chn"
     },
     {
-      "tieu_de": "Nghi vấn Iran sử dụng tín hiệu Starlink của tỷ phú Elon Musk để tấn công lực lượng Mỹ",
+      "tieu_de": "Ukraine lên kế hoạch phá hủy hoàn toàn cầu Kerch ở Crimea",
       "chu_de": "Thế giới & địa chính trị",
-      "diem_tac_dong": 6,
-      "ly_do": "Nghi vấn Iran sử dụng Starlink tấn công Mỹ, gây lo ngại về an ninh mạng và địa chính trị.",
+      "diem_tac_dong": 5,
+      "ly_do": "Kế hoạch tấn công cầu Kerch của Ukraine làm tăng căng thẳng địa chính trị.",
       "sac_thai": "tiêu cực",
-      "nguon": "CafeF Tài chính quốc tế",
-      "so_nguon": 1,
-      "thoi_gian": "2026-11-29 15:13",
-      "link": "https://cafef.vn/nghi-van-iran-su-dung-tin-hieu-starlink-cua-ty-phu-elon-musk-de-tan-cong-luc-luong-my-188261129151406696.chn"
-    },
-    {
-      "tieu_de": "Đồ điện tử toàn cầu ngày càng đắt đỏ",
-      "chu_de": "Hàng hóa",
-      "diem_tac_dong": 6,
-      "ly_do": "Đồ điện tử toàn cầu ngày càng đắt đỏ do cơn sốt AI, ảnh hưởng đến chi phí sản xuất.",
-      "sac_thai": "tiêu cực",
-      "nguon": "VnExpress Kinh doanh",
-      "so_nguon": 1,
-      "thoi_gian": "2026-11-29 15:09",
-      "link": "https://vnexpress.net/do-dien-tu-toan-cau-ngay-cang-dat-do-5150199.html"
-    },
-    {
-      "tieu_de": "Quan điểm áp thuế khó bị thách thức của ông Trump",
-      "chu_de": "Thế giới & địa chính trị",
-      "diem_tac_dong": 6,
-      "ly_do": "Quan điểm áp thuế của ông Trump có thể ảnh hưởng đến thương mại toàn cầu.",
-      "sac_thai": "tiêu cực",
-      "nguon": "VnExpress Kinh doanh",
-      "so_nguon": 1,
-      "thoi_gian": "2026-11-29 10:00",
-      "link": "https://vnexpress.net/quan-diem-ap-thue-kho-bi-thach-thuc-cua-ong-trump-5150057.html"
+      "nguon": "CafeF Tài chính quốc tế, VnExpress Thế giới",
+      "so_nguon": 2,
+      "thoi_gian": "2026-11-29 21:11",
+      "link": "https://cafef.vn/ukraine-len-ke-hoach-pha-huy-hoan-toan-cau-kerch-o-crimea-18826112920000691.chn"
     }
   ]
 }
