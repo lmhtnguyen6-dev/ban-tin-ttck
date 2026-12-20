@@ -1,5 +1,5 @@
 {
-  "cap_nhat_luc": "2026-12-21 00:08:03",
+  "cap_nhat_luc": "2026-12-21 04:24:20",
   "che_do": "ai",
   "so_tin": 30,
   "tin": [
@@ -7,7 +7,7 @@
       "tieu_de": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
       "chu_de": "Dòng tiền & khối ngoại",
       "diem_tac_dong": 7,
-      "ly_do": "Dòng vốn ngoại dịch chuyển và phân bổ vào thị trường chứng khoán.",
+      "ly_do": "Dòng vốn ngoại và thông tin nâng hạng tác động lớn tới thanh khoản và xu hướng thị trường.",
       "sac_thai": "tích cực",
       "nguon": "CafeF Chứng khoán",
       "so_nguon": 1,
@@ -15,10 +15,21 @@
       "link": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn"
     },
     {
+      "tieu_de": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
+      "chu_de": "Doanh nghiệp niêm yết",
+      "diem_tac_dong": 7,
+      "ly_do": "Đề xuất mới về giới hạn đầu tư trái phiếu tác động mạnh trực tiếp đến nhóm công ty chứng khoán.",
+      "sac_thai": "tiêu cực",
+      "nguon": "CafeF Chứng khoán",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-21 00:05",
+      "link": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn"
+    },
+    {
       "tieu_de": "Góc nhìn chuyên gia: Chứng khoán tuần tới có thể mất thêm 40 điểm, hồi hộp chờ một thông tin quan trọng sắp công bố",
       "chu_de": "Dòng tiền & khối ngoại",
       "diem_tac_dong": 7,
-      "ly_do": "Áp lực điều chỉnh mạnh của VN-Index và sự dịch chuyển dòng tiền.",
+      "ly_do": "Biến động điểm số thị trường và diễn biến dòng tiền ảnh hưởng trực tiếp đến tâm lý nhà đầu tư ngắn hạn.",
       "sac_thai": "tiêu cực",
       "nguon": "CafeF Chứng khoán",
       "so_nguon": 1,
@@ -27,9 +38,9 @@
     },
     {
       "tieu_de": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán",
-      "chu_de": "Chính sách & NHNN",
+      "chu_de": "Vĩ mô Việt Nam",
       "diem_tac_dong": 6,
-      "ly_do": "Hợp nhất sàn giao dịch cải thiện cấu trúc và chất lượng thị trường.",
+      "ly_do": "Hợp nhất thị trường cổ phiếu niêm yết giúp cải thiện cấu trúc và chất lượng thị trường.",
       "sac_thai": "tích cực",
       "nguon": "CafeF Chứng khoán",
       "so_nguon": 1,
@@ -37,21 +48,21 @@
       "link": "https://cafef.vn/hop-nhat-thi-truong-co-phieu-niem-yet-buoc-chuyen-quan-trong-nang-chat-luong-thi-truong-chung-khoan-188261220135935437.chn"
     },
     {
-      "tieu_de": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
+      "tieu_de": "Một ngân hàng sắp chi gần 3.200 tỷ đồng trả cổ tức tiền mặt, thanh toán ngay đầu năm 2027",
       "chu_de": "Doanh nghiệp niêm yết",
       "diem_tac_dong": 6,
-      "ly_do": "Quy định mới về trái phiếu tác động mạnh đến nhóm công ty chứng khoán.",
-      "sac_thai": "tiêu cực",
-      "nguon": "CafeF Chứng khoán",
+      "ly_do": "Thông tin chi trả cổ tức tiền mặt tỷ lệ lớn hỗ trợ tích cực giá cổ phiếu ngân hàng.",
+      "sac_thai": "tích cực",
+      "nguon": "CafeF Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-21 00:05",
-      "link": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn"
+      "thoi_gian": "2026-12-20 22:54",
+      "link": "https://cafef.vn/mot-ngan-hang-sap-chi-gan-3200-ty-dong-tra-co-tuc-tien-mat-thanh-toan-ngay-dau-nam-2027-188261220225544096.chn"
     },
     {
       "tieu_de": "Hai lần tăng lãi suất vẫn chưa đủ, Fed đứng trước nguy cơ lạm phát 'bám rễ' trong nền kinh tế lớn nhất thế giới",
       "chu_de": "Fed & lãi suất toàn cầu",
       "diem_tac_dong": 6,
-      "ly_do": "Rủi ro lạm phát kéo dài tại Mỹ ảnh hưởng chính sách lãi suất của Fed.",
+      "ly_do": "Rủi ro lạm phát và động thái của Fed ảnh hưởng đến tâm lý và dòng vốn toàn cầu.",
       "sac_thai": "tiêu cực",
       "nguon": "CafeF Tài chính quốc tế",
       "so_nguon": 1,
@@ -59,10 +70,32 @@
       "link": "https://cafef.vn/hai-lan-tang-lai-suat-van-chua-du-fed-dung-truoc-nguy-co-lam-phat-bam-re-trong-nen-kinh-te-lon-nhat-the-gioi-188261220120212125.chn"
     },
     {
+      "tieu_de": "Dự báo lãi suất huy động niêm yết và lãi suất ngân hàng thực trả năm 2027",
+      "chu_de": "Vĩ mô Việt Nam",
+      "diem_tac_dong": 6,
+      "ly_do": "Dự báo tăng trưởng tín dụng và áp lực chất lượng tài sản ảnh hưởng tới nhóm ngân hàng và chứng khoán.",
+      "sac_thai": "trung tính",
+      "nguon": "CafeF Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-20 19:58",
+      "link": "https://cafef.vn/du-bao-lai-suat-huy-dong-niem-yet-va-lai-suat-ngan-hang-thuc-tra-nam-2027-188261220175915016.chn"
+    },
+    {
+      "tieu_de": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm",
+      "chu_de": "Dòng tiền & khối ngoại",
+      "diem_tac_dong": 6,
+      "ly_do": "Sự dịch chuyển dòng vốn ngoại giữa các nhóm ngành tác động phân hóa giá cổ phiếu.",
+      "sac_thai": "trung tính",
+      "nguon": "CafeF Chứng khoán",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-21 00:01",
+      "link": "https://cafef.vn/giua-lan-song-rut-von-ky-luc-mot-nhom-co-phieu-van-hut-hang-nghin-ty-von-ngoai-tu-dau-nam-188261220223840408.chn"
+    },
+    {
       "tieu_de": "Hai đại gia dầu khí vốn hóa gần 11 tỷ USD còn 3 - 8 tháng để khắc phục điều kiện công ty đại chúng",
       "chu_de": "Doanh nghiệp niêm yết",
       "diem_tac_dong": 6,
-      "ly_do": "Petrovietnam có thể phải thoái bớt vốn tại BSR và PV GAS.",
+      "ly_do": "Yêu cầu cơ cấu cổ đông đối với các doanh nghiệp dầu khí lớn ảnh hưởng đến cung cầu cổ phiếu.",
       "sac_thai": "trung tính",
       "nguon": "CafeF Doanh nghiệp",
       "so_nguon": 1,
@@ -70,43 +103,54 @@
       "link": "https://cafef.vn/hai-dai-gia-dau-khi-von-hoa-gan-11-ty-usd-con-3-8-thang-de-khac-phuc-dieu-kien-cong-ty-dai-chung-188261220231048491.chn"
     },
     {
-      "tieu_de": "Data Talk | Macro Insight: Giá dầu giảm – Món quà cho nền kinh tế 2027?",
-      "chu_de": "Hàng hóa",
+      "tieu_de": "Tập đoàn nhà nước lớn nhất Việt Nam đầu tư 29,2 tỷ USD vào 99 dự án, 'dọn đường' nhắm vào top doanh thu lớn nhất thế giới",
+      "chu_de": "Doanh nghiệp niêm yết",
       "diem_tac_dong": 6,
-      "ly_do": "Giá dầu dự báo giảm hỗ trợ chi phí cho nền kinh tế.",
+      "ly_do": "Kế hoạch đầu tư lớn của tập đoàn nhà nước thúc đẩy triển vọng các doanh nghiệp hạ tầng, năng lượng.",
       "sac_thai": "tích cực",
-      "nguon": "VietnamBiz Hàng hóa",
+      "nguon": "CafeF Doanh nghiệp",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-21 00:07",
-      "link": "https://vietnambiz.vn/data-talk-macro-insight-gia-dau-giam-mon-qua-cho-nen-kinh-te-2027-20261218165659878.htm"
+      "thoi_gian": "2026-12-21 00:02",
+      "link": "https://cafef.vn/tap-doan-nha-nuoc-lon-nhat-viet-nam-dau-tu-292-ty-usd-vao-99-du-an-don-duong-nham-vao-top-doanh-thu-lon-nhat-the-gioi-188261220231138529.chn"
     },
     {
-      "tieu_de": "Giá xăng dầu hôm nay 18/12: Tăng 4% vì các cuộc tấn công tàu chở dầu tại Trung Đông",
+      "tieu_de": "Viconship chốt ngày phát hành thềm gần 206 triệu cổ phiếu",
+      "chu_de": "Doanh nghiệp niêm yết",
+      "diem_tac_dong": 6,
+      "ly_do": "Việc chốt phát hành cổ phiếu trả cổ tức và chào bán làm tăng quy mô vốn và thay đổi giá cổ phiếu.",
+      "sac_thai": "trung tính",
+      "nguon": "CafeF Chứng khoán",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-20 14:29",
+      "link": "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn"
+    },
+    {
+      "tieu_de": "Ông lớn Phố Wall liên tiếp hạ dự báo giá bạc năm 2027",
       "chu_de": "Hàng hóa",
       "diem_tac_dong": 6,
-      "ly_do": "Giá dầu thô tăng mạnh do xung đột tại Trung Đông.",
+      "ly_do": "Việc điều chỉnh dự báo giá bạc quốc tế tác động đến cổ phiếu ngành khai khoáng và vật liệu.",
       "sac_thai": "tiêu cực",
-      "nguon": "VietnamBiz Hàng hóa",
+      "nguon": "CafeF Chứng khoán",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-21 00:07",
-      "link": "https://vietnambiz.vn/gia-xang-dau-hom-nay-1812-tang-4-vi-cac-cuoc-tan-cong-tau-cho-dau-tai-trung-dong-2026121873734598.htm"
+      "thoi_gian": "2026-12-21 00:04",
+      "link": "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn"
     },
     {
-      "tieu_de": "EU tăng 11,55% hạn ngạch riêng cho thép Việt Nam",
-      "chu_de": "Hàng hóa",
+      "tieu_de": "Viettel Campuchia khởi công Trung tâm Dữ liệu hơn 60 triệu USD, mở rộng đầu tư hạ tầng số quốc tế",
+      "chu_de": "Doanh nghiệp niêm yết",
       "diem_tac_dong": 6,
-      "ly_do": "EU tăng hạn ngạch thuế quan thép hỗ trợ lớn cho doanh nghiệp thép Việt.",
+      "ly_do": "Việc mở rộng hạ tầng số quốc tế tạo động lực tăng trưởng dài hạn cho doanh nghiệp viễn thông.",
       "sac_thai": "tích cực",
-      "nguon": "VietnamBiz Hàng hóa",
+      "nguon": "CafeF Doanh nghiệp",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-21 00:07",
-      "link": "https://vietnambiz.vn/eu-tang-1155-han-ngach-rieng-cho-thep-viet-nam-2026121974536556.htm"
+      "thoi_gian": "2026-12-20 20:32",
+      "link": "https://cafef.vn/viettel-campuchia-khoi-cong-trung-tam-du-lieu-hon-60-trieu-usd-mo-rong-dau-tu-ha-tang-so-quoc-te-18826122019535163.chn"
     },
     {
       "tieu_de": "Chỉ 16 ngày, một nhà thầu đã đúc xong phiến dầm 750 tấn trên tuyến đường sắt 5,6 tỷ USD của tỷ phú Phạm Nhật Vượng",
       "chu_de": "Doanh nghiệp niêm yết",
       "diem_tac_dong": 6,
-      "ly_do": "Coteccons đẩy nhanh tiến độ thi công dự án đường sắt lớn.",
+      "ly_do": "Tiến độ thi công dự án trọng điểm thúc đẩy kết quả kinh doanh của các doanh nghiệp xây dựng lớn.",
       "sac_thai": "tích cực",
       "nguon": "CafeF Doanh nghiệp",
       "so_nguon": 1,
@@ -117,7 +161,7 @@
       "tieu_de": "Lần đầu tiên, kinh tế Việt Nam lập kỷ lục hơn 1.200 tỷ USD trong một lĩnh vực",
       "chu_de": "Vĩ mô Việt Nam",
       "diem_tac_dong": 6,
-      "ly_do": "Kinh tế Việt Nam đạt mốc kỷ lục lớn về giá trị sản xuất và thương mại.",
+      "ly_do": "Các số liệu kỷ lục về kinh tế vĩ mô phản ánh sức khỏe chung của nền kinh tế.",
       "sac_thai": "tích cực",
       "nguon": "CafeF Vĩ mô",
       "so_nguon": 1,
@@ -128,7 +172,7 @@
       "tieu_de": "Tasco thâu tóm Cốc Cốc để làm gì?",
       "chu_de": "Doanh nghiệp niêm yết",
       "diem_tac_dong": 6,
-      "ly_do": "Tasco thâu tóm Cốc Cốc nhằm tối ưu hóa hệ sinh thái doanh nghiệp.",
+      "ly_do": "Thương vụ M&A chiến lược mở rộng hệ sinh thái số giúp gia tăng giá trị cho doanh nghiệp niêm yết.",
       "sac_thai": "tích cực",
       "nguon": "CafeF Doanh nghiệp",
       "so_nguon": 1,
@@ -136,11 +180,22 @@
       "link": "https://cafef.vn/tasco-thau-tom-coc-coc-de-lam-gi-188261220095706489.chn"
     },
     {
+      "tieu_de": "Gia hạn mở gói thầu hơn 26.000 tỷ thuộc Nhiệt điện Quảng Trạch III",
+      "chu_de": "Doanh nghiệp niêm yết",
+      "diem_tac_dong": 6,
+      "ly_do": "Việc gia hạn gói thầu năng lượng lớn ảnh hưởng đến tiến độ và triển vọng của các doanh nghiệp hạ tầng điện.",
+      "sac_thai": "trung tính",
+      "nguon": "CafeF Doanh nghiệp",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-20 19:30",
+      "link": "https://cafef.vn/gia-han-mo-goi-thau-hon-26000-ty-thuoc-nhiet-dien-quang-trach-iii-188261220193051851.chn"
+    },
+    {
       "tieu_de": "Đề xuất EVN không còn lập khung giá phát điện từ năm 2027",
       "chu_de": "Chính sách & NHNN",
       "diem_tac_dong": 6,
-      "ly_do": "Đề xuất chuyển quyền lập khung giá điện giảm xung đột lợi ích ngành điện.",
-      "sac_thai": "tích cực",
+      "ly_do": "Thay đổi quy định lập khung giá phát điện tác động trực tiếp đến cơ chế giá và nhóm cổ phiếu điện.",
+      "sac_thai": "trung tính",
       "nguon": "CafeF Doanh nghiệp",
       "so_nguon": 1,
       "thoi_gian": "2026-12-20 19:29",
@@ -150,7 +205,7 @@
       "tieu_de": "Hôm nay (20/12), tuyến cao tốc 29.300 tỷ đồng, dài hơn 82km nối Thái Nguyên - Cao Bằng chính thức khởi công",
       "chu_de": "Vĩ mô Việt Nam",
       "diem_tac_dong": 6,
-      "ly_do": "Khởi công tuyến cao tốc lớn thúc đẩy giải ngân đầu tư công.",
+      "ly_do": "Việc khởi công các tuyến cao tốc lớn thúc đẩy giải ngân đầu tư công và nhóm cổ phiếu xây dựng, vật liệu.",
       "sac_thai": "tích cực",
       "nguon": "CafeF Vĩ mô",
       "so_nguon": 1,
@@ -158,32 +213,76 @@
       "link": "https://cafef.vn/hom-nay-20-12-tuyen-cao-toc-29300-ty-dong-dai-hon-82km-noi-thai-nguyen-cao-bang-chinh-thuc-khoi-cong-188261220181920196.chn"
     },
     {
-      "tieu_de": "Một ngân hàng sắp chi gần 3.200 tỷ đồng trả cổ tức tiền mặt, thanh toán ngay đầu năm 2027",
+      "tieu_de": "AgriS dự kiến mua lại trước hạn lô trái phiếu 500 tỷ đồng",
       "chu_de": "Doanh nghiệp niêm yết",
-      "diem_tac_dong": 5,
-      "ly_do": "Ngân hàng chi lớn trả cổ tức tiền mặt tác động tích cực đến cổ đông.",
+      "diem_tac_dong": 6,
+      "ly_do": "Việc mua lại trái phiếu trước hạn thể hiện sức khỏe tài chính và khả năng thanh khoản của doanh nghiệp.",
       "sac_thai": "tích cực",
-      "nguon": "CafeF Tài chính",
+      "nguon": "CafeF Doanh nghiệp",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-20 22:54",
-      "link": "https://cafef.vn/mot-ngan-hang-sap-chi-gan-3200-ty-dong-tra-co-tuc-tien-mat-thanh-toan-ngay-dau-nam-2027-188261220225544096.chn"
+      "thoi_gian": "2026-12-20 10:03",
+      "link": "https://cafef.vn/agris-du-kien-mua-lai-truoc-han-lo-trai-phieu-500-ty-dong-188261220094457007.chn"
     },
     {
-      "tieu_de": "Dự báo lãi suất huy động niêm yết và lãi suất ngân hàng thực trả năm 2027",
-      "chu_de": "Vĩ mô Việt Nam",
-      "diem_tac_dong": 5,
-      "ly_do": "Dự báo tăng trưởng tín dụng và áp lực biên lãi thuần ngân hàng.",
-      "sac_thai": "trung tính",
-      "nguon": "CafeF Tài chính",
+      "tieu_de": "Đề xuất áp dụng thống nhất một mức ưu đãi trong đấu thầu với hàng hóa có xuất xứ Việt Nam",
+      "chu_de": "Chính sách & NHNN",
+      "diem_tac_dong": 6,
+      "ly_do": "Chính sách ưu đãi đấu thầu cho hàng hóa nội địa hỗ trợ trực tiếp các doanh nghiệp sản xuất trong nước.",
+      "sac_thai": "tích cực",
+      "nguon": "CafeF Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-20 19:58",
-      "link": "https://cafef.vn/du-bao-lai-suat-huy-dong-niem-yet-va-lai-suat-ngan-hang-thuc-tra-nam-2027-188261220175915016.chn"
+      "thoi_gian": "2026-12-20 16:36",
+      "link": "https://cafef.vn/de-xuat-ap-dung-thong-nhat-mot-muc-uu-dai-trong-dau-thau-voi-hang-hoa-co-xuat-xu-viet-nam-188261220155326938.chn"
+    },
+    {
+      "tieu_de": "Mua 27 toa tàu Trung Quốc trị giá hơn 2.000 tỷ đồng cho tuyến đường sắt 18,3km, nối sân bay quốc tế với SVĐ quốc gia, dự kiến hoạt động ngay năm 2027",
+      "chu_de": "Vĩ mô Việt Nam",
+      "diem_tac_dong": 6,
+      "ly_do": "Việc đầu tư các dự án giao thông đô thị lớn thúc đẩy giải ngân đầu tư công và phát triển hạ tầng.",
+      "sac_thai": "tích cực",
+      "nguon": "CafeF Tài chính quốc tế",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-20 13:50",
+      "link": "https://cafef.vn/mua-27-toa-tau-trung-quoc-tri-gia-hon-2000-ty-dong-cho-tuyen-duong-sat-183km-noi-san-bay-quoc-te-voi-svd-quoc-gia-du-kien-hoat-dong-ngay-nam-2027-188261220124140617.chn"
+    },
+    {
+      "tieu_de": "Lần đầu xuất khẩu thủy tinh thu gần 1,5 tỷ USD",
+      "chu_de": "Vĩ mô Việt Nam",
+      "diem_tac_dong": 6,
+      "ly_do": "Kim ngạch xuất khẩu ngành thủy tinh đạt kỷ lục góp phần tích cực vào tăng trưởng xuất nhập khẩu chung.",
+      "sac_thai": "tích cực",
+      "nguon": "VnExpress Kinh doanh",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-20 08:38",
+      "link": "https://vnexpress.net/lan-dau-xuat-khau-thuy-tinh-thu-gan-1-5-ty-usd-5158070.html"
+    },
+    {
+      "tieu_de": "PVOIL lập kỷ lục doanh thu 300.000 tỷ đồng, tăng gấp đôi, trở thành “quán quân” của Petrovietnam",
+      "chu_de": "Doanh nghiệp niêm yết",
+      "diem_tac_dong": 6,
+      "ly_do": "Kết quả kinh doanh kỷ lục với doanh thu tăng mạnh phản ánh hiệu quả hoạt động tích cực của doanh nghiệp dầu khí.",
+      "sac_thai": "tích cực",
+      "nguon": "CafeF Doanh nghiệp",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-20 10:46",
+      "link": "https://cafef.vn/pvoil-lap-ky-luc-doanh-thu-300000-ty-dong-tang-gap-doi-tro-thanh-quan-quan-cua-petrovietnam-188261220094326171.chn"
+    },
+    {
+      "tieu_de": "Bà Đoàn Thị Đẹp chi hơn 96 tỷ mua 9 triệu cổ phiếu trở thành cổ đông lớn của Chứng khoán Bảo Minh",
+      "chu_de": "Doanh nghiệp niêm yết",
+      "diem_tac_dong": 5,
+      "ly_do": "Giao dịch mua lượng lớn cổ phiếu của cổ đông lớn tác động tích cực đến thị giá mã chứng khoán.",
+      "sac_thai": "tích cực",
+      "nguon": "CafeF Doanh nghiệp",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-20 08:42",
+      "link": "https://cafef.vn/ba-doan-thi-dep-chi-hon-96-ty-mua-9-trieu-co-phieu-tro-thanh-co-dong-lon-cua-chung-khoan-bao-minh-188261220084302408.chn"
     },
     {
       "tieu_de": "Bí ẩn cú góp vốn 1,7 tỷ USD tại TP.HCM: Một cái tên lạ vốn 50 tỷ đồng lọt vào top thương vụ FDI lớn nhất Việt Nam năm 2026",
       "chu_de": "Vĩ mô Việt Nam",
       "diem_tac_dong": 5,
-      "ly_do": "Thương vụ góp vốn FDI lớn tác động tích cực đến vĩ mô.",
+      "ly_do": "Quy mô vốn FDI lớn góp phần tích cực vào bức tranh thu hút đầu tư nước ngoài của nền kinh tế.",
       "sac_thai": "tích cực",
       "nguon": "CafeF Doanh nghiệp",
       "so_nguon": 1,
@@ -191,21 +290,10 @@
       "link": "https://cafef.vn/bi-an-cu-gop-von-17-ty-usd-tai-tphcm-mot-cai-ten-la-von-50-ty-dong-lot-vao-top-thuong-vu-fdi-lon-nhat-viet-nam-nam-2026-188261220230948633.chn"
     },
     {
-      "tieu_de": "Giá thép hôm nay 18/12: Đi xuống khi thị trường chậm lại, tồn kho cao",
-      "chu_de": "Hàng hóa",
-      "diem_tac_dong": 5,
-      "ly_do": "Giá thép giảm do tồn kho cao và nhu cầu chậm.",
-      "sac_thai": "tiêu cực",
-      "nguon": "VietnamBiz Hàng hóa",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-21 00:07",
-      "link": "https://vietnambiz.vn/gia-thep-hom-nay-1812-di-xuong-khi-thi-truong-cham-lai-ton-kho-cao-2026121719141468.htm"
-    },
-    {
       "tieu_de": "Hai doanh nghiệp bán than đồng loạt chia cổ tức tiền mặt trên 240%",
       "chu_de": "Doanh nghiệp niêm yết",
       "diem_tac_dong": 5,
-      "ly_do": "Doanh nghiệp ngành than chia cổ tức tiền mặt tỷ lệ cao.",
+      "ly_do": "Cổ tức tiền mặt tỷ lệ cao đem lại dòng tiền trực tiếp hấp dẫn cho cổ đông doanh nghiệp ngành than.",
       "sac_thai": "tích cực",
       "nguon": "CafeF Doanh nghiệp",
       "so_nguon": 1,
@@ -213,54 +301,10 @@
       "link": "https://cafef.vn/hai-doanh-nghiep-ban-than-dong-loat-chia-co-tuc-tien-mat-tren-240-188261220084453576.chn"
     },
     {
-      "tieu_de": "Viconship chốt ngày phát hành thềm gần 206 triệu cổ phiếu",
-      "chu_de": "Doanh nghiệp niêm yết",
-      "diem_tac_dong": 5,
-      "ly_do": "Viconship chốt quyền phát hành lượng lớn cổ phiếu trả cổ tức và chào bán.",
-      "sac_thai": "trung tính",
-      "nguon": "CafeF Chứng khoán",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-20 14:29",
-      "link": "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn"
-    },
-    {
-      "tieu_de": "Trung Quốc đổi quy định ghi nhãn, hàng Việt có thể phải sửa bao bì",
-      "chu_de": "Vĩ mô Việt Nam",
-      "diem_tac_dong": 5,
-      "ly_do": "Quy định nhãn mác mới của Trung Quốc tác động đến doanh nghiệp xuất khẩu.",
-      "sac_thai": "tiêu cực",
-      "nguon": "VietnamBiz Hàng hóa",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-21 00:07",
-      "link": "https://vietnambiz.vn/trung-quoc-doi-quy-dinh-ghi-nhan-hang-viet-co-the-phai-sua-bao-bi-20261219182832961.htm"
-    },
-    {
-      "tieu_de": "Lãi suất ngân hàng Quân đội (MB) ngày 20/12: Gửi tiết kiệm kỳ hạn nào hưởng lãi suất cao nhất?",
-      "chu_de": "Chính sách & NHNN",
-      "diem_tac_dong": 5,
-      "ly_do": "Biến động lãi suất huy động tại các ngân hàng thương mại.",
-      "sac_thai": "trung tính",
-      "nguon": "CafeF Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-20 14:53",
-      "link": "https://cafef.vn/lai-suat-ngan-hang-quan-doi-mb-ngay-20-12-gui-tiet-kiem-ky-han-nao-huong-lai-suat-cao-nhat-188261220145431394.chn"
-    },
-    {
-      "tieu_de": "Ông lớn Phố Wall liên tiếp hạ dự báo giá bạc năm 2027",
-      "chu_de": "Hàng hóa",
-      "diem_tac_dong": 5,
-      "ly_do": "Phố Wall hạ dự báo giá bạc năm 2027 do nhu cầu suy yếu.",
-      "sac_thai": "tiêu cực",
-      "nguon": "CafeF Chứng khoán",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-21 00:04",
-      "link": "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn"
-    },
-    {
       "tieu_de": "Tỷ phú Nguyễn Thị Phương Thảo nắm đội máy bay 'khủng' 146 chiếc tại Việt Nam, Thái Lan, Kazakhstan và Úc: Lên lịch đón 14 tàu mới trong 14 ngày",
       "chu_de": "Doanh nghiệp niêm yết",
       "diem_tac_dong": 5,
-      "ly_do": "Quy mô đội bay lớn và kế hoạch mở rộng của Vietjet.",
+      "ly_do": "Quy mô đội tàu bay lớn và kế hoạch mở rộng đội bay hỗ trợ triển vọng kinh doanh của hãng hàng không.",
       "sac_thai": "tích cực",
       "nguon": "CafeF Doanh nghiệp",
       "so_nguon": 1,
@@ -268,43 +312,10 @@
       "link": "https://cafef.vn/ty-phu-nguyen-thi-phuong-thao-nam-doi-may-bay-khung-146-chiec-tai-viet-nam-thai-lan-kazakhstan-va-uc-len-lich-don-14-tau-moi-trong-14-ngay-188261220232619363.chn"
     },
     {
-      "tieu_de": "Giá cà phê hôm nay 18/12: Tiếp đà tăng mạnh, giá cà phê trong nước lên gần 72.000 đồng/kg",
-      "chu_de": "Hàng hóa",
-      "diem_tac_dong": 5,
-      "ly_do": "Giá cà phê tăng mạnh liên tiếp do nông dân hạn chế bán ra.",
-      "sac_thai": "tích cực",
-      "nguon": "VietnamBiz Hàng hóa",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-21 00:07",
-      "link": "https://vietnambiz.vn/gia-ca-phe-hom-nay-1812-tiep-da-tang-manh-gia-ca-phe-trong-nuoc-len-gan-72000-dongkg-2026121872831539.htm"
-    },
-    {
-      "tieu_de": "Anh chưa áp dụng biện pháp tự vệ tạm thời với sản phẩm PET Việt Nam",
-      "chu_de": "Vĩ mô Việt Nam",
-      "diem_tac_dong": 5,
-      "ly_do": "Anh chưa áp dụng biện pháp tự vệ tạm thời giúp duy trì xuất khẩu.",
-      "sac_thai": "tích cực",
-      "nguon": "VietnamBiz Hàng hóa",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-21 00:07",
-      "link": "https://vietnambiz.vn/anh-chua-ap-dung-bien-phap-tu-ve-tam-thoi-voi-san-pham-pet-viet-nam-2026121919158728.htm"
-    },
-    {
-      "tieu_de": "Doanh nghiệp xăng dầu lo khó xoay nguồn hàng khi nguồn cung gián đoạn",
-      "chu_de": "Hàng hóa",
-      "diem_tac_dong": 5,
-      "ly_do": "Doanh nghiệp xăng dầu lo ngại gián đoạn nguồn cung ứng.",
-      "sac_thai": "tiêu cực",
-      "nguon": "VietnamBiz Hàng hóa",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-21 00:07",
-      "link": "https://vietnambiz.vn/doanh-nghiep-xang-dau-lo-kho-xoay-nguon-hang-khi-nguon-cung-gian-doan-20261219143016202.htm"
-    },
-    {
       "tieu_de": "Tự “lọc tro xỉ thành vàng\", doanh nghiệp Việt chinh phục 7 đại thủy điện, khiến cả người Mỹ khó tính phải gật đầu",
       "chu_de": "Doanh nghiệp niêm yết",
       "diem_tac_dong": 5,
-      "ly_do": "Doanh nghiệp Việt thành công trong xử lý tro xỉ nhiệt điện.",
+      "ly_do": "Sáng kiến công nghệ và xử lý chất thải mở rộng biên lợi nhuận và không gian phát triển cho doanh nghiệp.",
       "sac_thai": "tích cực",
       "nguon": "CafeF Doanh nghiệp",
       "so_nguon": 1,
@@ -313,25 +324,14 @@
     },
     {
       "tieu_de": "Việt Nam muốn phát triển thêm sàn thương mại điện tử nội địa",
-      "chu_de": "Vĩ mô Việt Nam",
+      "chu_de": "Chính sách & NHNN",
       "diem_tac_dong": 5,
-      "ly_do": "Chính sách phát triển thương mại điện tử nội địa thúc đẩy ngành bán lẻ.",
+      "ly_do": "Chính sách phát triển thương mại điện tử nội địa hỗ trợ nhóm doanh nghiệp bán lẻ và công nghệ.",
       "sac_thai": "tích cực",
       "nguon": "VnExpress Kinh doanh",
       "so_nguon": 1,
       "thoi_gian": "2026-12-20 21:31",
       "link": "https://vnexpress.net/viet-nam-muon-phat-trien-them-san-thuong-mai-dien-tu-noi-dia-5158202.html"
-    },
-    {
-      "tieu_de": "Bitcoin dự báo đối mặt năm 2027 nhiều thách thức",
-      "chu_de": "Dòng tiền & khối ngoại",
-      "diem_tac_dong": 5,
-      "ly_do": "Bitcoin đối mặt nhiều sức ép về dòng vốn và lãi suất năm 2027.",
-      "sac_thai": "tiêu cực",
-      "nguon": "CafeF Tài chính quốc tế",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-20 20:22",
-      "link": "https://cafef.vn/bitcoin-du-bao-doi-mat-nam-2027-nhieu-thach-thuc-188261220185323881.chn"
     }
   ]
 }
